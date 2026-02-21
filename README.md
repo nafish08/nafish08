@@ -49,12 +49,15 @@ Let's embark on a journey to build captivating web experiences that leave a last
 [![React](https://img.shields.io/badge/-React-61DAFB?style=flat&logo=react&logoColor=white)](https://github.com/nafish08)
 [![PHP](https://img.shields.io/badge/-PHP-777BB4?style=flat&logo=php&logoColor=white)](https://github.com/nafish08)
 
-## 📈 My GitHub Stats
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=nafish08&layout=compact&theme=radical)
-
-## 🏆 My Trophies
+## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=nafish08&theme=nord" alt="GitHub Trophies" />
+  <img src="https://github-readme-stats.vercel.app/api?username=nafish08&show_icons=true&theme=radical" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nafish08&layout=compact&theme=radical" />
+</p>
+
+## 🏆 GitHub Trophies
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=nafish08&theme=nord" />
 </p>
