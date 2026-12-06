@@ -23,13 +23,13 @@ Scientific data processing and visualization for the Erfurt–Sundhausen fiber l
 
 **Stack:** Python, Pandas, NumPy, SciPy, Plotly, Streamlit
 
-### Embedded Systems Simulation — University Team Project
+### Embedded Systems Simulation - University Team Project
 
 Contributed to a Qt/C++ simulation environment for embedded systems, focusing on pin interfaces, connection management, undo functionality, UART communication between simulated boards, and LED, button and I²C sensor components.
 
 **Stack:** C++, Qt 6, CMake, UART, I²C
 
-### [Dental Care — Web Application](https://github.com/nafish08/dental-care-client)
+### [Dental Care - Web Application](https://github.com/nafish08/dental-care-client)
 
 A web development project with separate [client](https://github.com/nafish08/dental-care-client) and [server](https://github.com/nafish08/dental-care-server) repositories.
 
@@ -37,8 +37,8 @@ A web development project with separate [client](https://github.com/nafish08/den
 
 ## Education
 
-- **M.Eng. Computer Engineering for IoT Systems** — Hochschule Nordhausen, Germany (ongoing)
-- **B.Sc. Computer Science and Engineering** — Bangladesh
+- **M.Eng. Computer Engineering for IoT Systems** - Hochschule Nordhausen, Germany (ongoing)
+- **B.Sc. Computer Science and Engineering** - Bangladesh
 
 ## Current interests
 
