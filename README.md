@@ -1,63 +1,58 @@
-# Hi there, I'm MD Nafish Sadik 👋
+# Hi, I'm Md. Nafish Sadik 👋
 
-🚀 Dynamic Front-End Web Developer | JavaScript, React, and PHP Specialist
+**M.Eng. Computer Engineering for IoT Systems | Embedded Systems | Data Analysis | Software Development**
 
-## About Me
+Based in Nordhausen, Germany, I am pursuing a master's degree at Hochschule Nordhausen, building on my bachelor's degree in Computer Science and Engineering. My interests span embedded systems, industrial digitalization, scientific data analysis and software development.
 
-Passionate about creating seamless and delightful user experiences. I specialize in front-end development with expertise in JavaScript, React, and PHP. 💻✨
+## Technical skills
 
-With a keen eye for detail and a creative mindset, I enjoy turning complex problems into simple, intuitive, and user-friendly solutions. 🌐🎨
+| Area | Technologies |
+| --- | --- |
+| Programming | Python, C++, JavaScript, PHP, SQL |
+| Embedded systems & IoT | Arduino, UART, I²C, sensor and component simulation |
+| Desktop development | Qt 6, CMake |
+| Data analysis & visualization | Pandas, NumPy, SciPy, Plotly, Streamlit |
+| Web development | React, Node.js, Express.js, HTML, CSS, Bootstrap |
+| Databases & tools | MySQL, MongoDB, Git, GitHub |
 
-Let's embark on a journey to build captivating web experiences that leave a lasting impression. Together, we can transform ideas into reality! 🚀
+## Selected projects
 
-## Skills
+### [Polarization Analysis & Interactive Dashboard](https://github.com/nafish08/polarization-analysis-with-realtime-dashboard)
 
-<!-- Badges for Skills -->
-<p align="center">
-  <img src="https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML">
-  <img src="https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS">
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL">
-  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=white" alt="React.js">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js">
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP">
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL">
-  <img src="https://img.shields.io/badge/jQuery-0769AD?style=for-the-badge&logo=jquery&logoColor=white" alt="jQuery">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap">
-  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS">
-  <img src="https://img.shields.io/badge/DaisyUI-65B81D?style=for-the-badge&logo=laravel&logoColor=white" alt="DaisyUI">
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB">
-  <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express.js">
-  <img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" alt="JWT">
-</p>
+Scientific data processing and visualization for the Erfurt–Sundhausen fiber link. The project includes an automated measurement-data pipeline, weather API integration, spectral analysis using Welch's method, and an interactive Streamlit dashboard.
 
-## GitHub Stats
+**Stack:** Python, Pandas, NumPy, SciPy, Plotly, Streamlit
 
-![Nafish's GitHub Stats](https://github-readme-stats.vercel.app/api?username=nafish08&show_icons=true&hide_title=true&count_private=true&hide=prs&theme=radical)
+### Embedded Systems Simulation — University Team Project
 
-## Let's Connect
+Contributed to a Qt/C++ simulation environment for embedded systems, focusing on pin interfaces, connection management, undo functionality, UART communication between simulated boards, and LED, button and I²C sensor components.
 
-- LinkedIn: [MD Nafish Sadik](https://www.linkedin.com/in/md-nafish-sadik/)
-- Twitter: [nafish08](https://twitter.com/nafish08)
-- Email: [nafish.sadik@gmail.com]
+**Stack:** C++, Qt 6, CMake, UART, I²C
 
-## Badges
+### [Dental Care — Web Application](https://github.com/nafish08/dental-care-client)
 
-[![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)](https://github.com/nafish08)
-[![React](https://img.shields.io/badge/-React-61DAFB?style=flat&logo=react&logoColor=white)](https://github.com/nafish08)
-[![PHP](https://img.shields.io/badge/-PHP-777BB4?style=flat&logo=php&logoColor=white)](https://github.com/nafish08)
+A web development project with separate [client](https://github.com/nafish08/dental-care-client) and [server](https://github.com/nafish08/dental-care-server) repositories.
 
-## 📊 GitHub Stats
+**Stack:** React, JavaScript, Node.js
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=nafish08&show_icons=true&theme=radical" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nafish08&layout=compact&theme=radical" />
-</p>
+## Education
 
-## 🏆 GitHub Trophies
+- **M.Eng. Computer Engineering for IoT Systems** — Hochschule Nordhausen, Germany (ongoing)
+- **B.Sc. Computer Science and Engineering** — Bangladesh
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=nafish08&theme=nord" />
-</p>
+## Current interests
+
+- Embedded software and IoT systems
+- Industrial automation and digitalization
+- Scientific computing and engineering data analysis
+- Software development and system integration
+
+I am interested in Werkstudent positions, internships and master's thesis opportunities in Germany related to these areas.
+
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/md-nafish-sadik/) · [GitHub](https://github.com/nafish08)
+
+---
+
+*Always learning, building and exploring practical engineering solutions.*
